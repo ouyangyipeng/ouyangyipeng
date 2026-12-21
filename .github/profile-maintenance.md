@@ -39,10 +39,15 @@ No additional secret or permission scope is needed.
 | Activity graph | [Activity Graph](https://github.com/Ashutosh00710/github-readme-activity-graph) concept | Local native-SVG fallback over the validated calendar |
 | Streaks | [Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats) | Pinned PHP renderer, rolling-year calendar adapter |
 | Typing tagline | [Typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | Download customized SVG |
-| Skill icons | [Skill Icons](https://github.com/LelouchFR/skill-icons) | Download chosen icons for both themes |
+| Skill icons | [Skill Icons](https://github.com/LelouchFR/skill-icons) | Validate and stage both checked-in SVGs |
 | Quote | [Readme Quotes](https://github.com/PiyushSuthar/github-readme-quotes) | Download and fix intrinsic image dimensions |
 | Contact badges | [Shields](https://shields.io/badges/static-badge) | Static repository-hosted SVGs, refreshed manually |
 | Profile views | [Komarev](https://github.com/antonkomarev/github-profile-views-counter) | Live monochrome badge using the existing GitHub username |
+
+When the skill list changes, update `profile/skills-light.svg` and
+`profile/skills-dark.svg` together with the alt text in `README.md`.
+Daily refreshes reuse these files so an outage at the icon provider cannot
+block updates to the live statistics. Missing or invalid SVGs fail validation.
 
 Trophy preserves the former rank filter (`-?,-C,-B`) in one row of six,
 displayed at 600px wide in the README and scaled down on smaller screens.

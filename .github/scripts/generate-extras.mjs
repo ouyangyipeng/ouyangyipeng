@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { calendarDays, normalizeDecoration, writeImage } from './visual-utils.mjs';
 
 const username = 'ouyangyipeng';
@@ -46,7 +46,6 @@ async function saveDecorations() {
     for (const [name, endpoint] of summaries) {
       urls.push([`${name}-${mode}.svg`, `https://github-profile-summary-cards.vercel.app/api/cards/${endpoint}?username=${username}&name=Yipeng%20Ouyang&theme=${theme}&utcOffset=8&animation=draw`, name]);
     }
-    urls.push([`skills-${mode}.svg`, `https://go-skill-icons.vercel.app/api/icons?i=python,cpp,rust,cuda,linux,git&theme=${mode}&perline=6`, 'skills']);
     urls.push([`quote-${mode}.svg`, `https://quotes-github-readme.vercel.app/api?type=horizontal&theme=${theme}`, 'quote']);
   }
   for (const [file, url, kind] of urls) {
@@ -54,6 +53,11 @@ async function saveDecorations() {
     const svg = normalizeDecoration(await response.text(), kind);
     await writeImage(`${folder}/${file}`, Buffer.from(svg));
     console.log(`Generated ${file}`);
+  }
+  // The skill list is fixed. Keep both themes in the validated image set.
+  for (const file of ['skills-light.svg', 'skills-dark.svg']) {
+    await writeImage(`${folder}/${file}`, await readFile(`profile/${file}`));
+    console.log(`Staged local ${file}`);
   }
 }
 
