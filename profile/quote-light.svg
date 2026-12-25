@@ -66,8 +66,9 @@
     
         </style>
         <div class="container">
-          <h3>The purpose of software engineering is to control complexity, not to create it.</h3>
-          <p>- Pamela Zave</p>
+          <h3>I think the best way to make JavaScript better would be to
+make it smaller. If we could just get it down to what it does really well and remove the features that add little or no value, it’s actually a better language.</h3>
+          <p>- Douglas Crockford</p>
         </div>
       </div>
     </foreignObject>
