@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>Often designers do complicated things that improve the capacity on a particular hardware platform when it might actually be cheaper to buy more hardware.</h3>
-          <p>- Martin Fowler</p>
+          <h3>Software is usually expected to be modified over the course of its productive life. The process of converting one correct program into a different correct program is extremely challenging.</h3>
+          <p>- Douglas Crockford</p>
         </div>
       </div>
     </foreignObject>
