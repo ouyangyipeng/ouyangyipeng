@@ -66,8 +66,8 @@
     
         </style>
         <div class="container">
-          <h3>If you think it's simple, then you have misunderstood the problem.</h3>
-          <p>- Bjarne Stroustrup</p>
+          <h3>Sadly, architecture has been undervalued for so long that many engineers regard life with a Big Ball of Mud as normal.</h3>
+          <p>- Joseph Yoder (computer scientist)</p>
         </div>
       </div>
     </foreignObject>
